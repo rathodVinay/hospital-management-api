@@ -1,0 +1,29 @@
+# Example PostgreSQL Configuration
+# Copy this file to application.properties and update with your database credentials
+
+spring.application.name=hosptial-learning
+
+# Server Configuration
+server.port=8080
+
+# Database Configuration (PostgreSQL)
+# Update these values according to your PostgreSQL setup
+spring.datasource.url=jdbc:postgresql://localhost:5432/hospitaldb
+spring.datasource.username=postgres
+spring.datasource.password=postgres
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# JPA/Hibernate Configuration
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.properties.hibernate.jdbc.lob.non_contextual_creation=true
+
+# API Configuration
+spring.jackson.serialization.write-dates-as-timestamps=false
+
+# Enable proper 404 handling
+spring.mvc.throw-exception-if-no-handler-found=true
+spring.web.resources.add-mappings=false
+
